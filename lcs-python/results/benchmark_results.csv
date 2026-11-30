@@ -1,0 +1,16 @@
+dataset,length,version,lcs_len,cpu_ms,peak_mem_kb,status
+Par_1_n10,10,A_Recursiva,4,0.9539,1.03,OK
+Par_1_n10,10,B_Hirschberg,4,0.0272,1.29,OK
+Par_1_n10,10,C_DP_Tabular,4,0.0103,1.15,OK
+Par_2_n14,14,A_Recursiva,6,110.3388,1.58,OK
+Par_2_n14,14,B_Hirschberg,6,0.0419,1.55,OK
+Par_2_n14,14,C_DP_Tabular,6,0.0175,1.99,OK
+Par_3_n100,100,A_Recursiva,,,,OMITIDO (O(2^n))
+Par_3_n100,100,B_Hirschberg,63,1.4644,7.11,OK
+Par_3_n100,100,C_DP_Tabular,63,0.646,82.4,OK
+Par_4_n500,500,A_Recursiva,,,,OMITIDO (O(2^n))
+Par_4_n500,500,B_Hirschberg,318,33.9882,30.36,OK
+Par_4_n500,500,C_DP_Tabular,318,18.1059,2124.02,OK
+Par_5_n1200,1200,A_Recursiva,,,,OMITIDO (O(2^n))
+Par_5_n1200,1200,B_Hirschberg,781,207.897,107.85,OK
+Par_5_n1200,1200,C_DP_Tabular,781,115.731,17835.26,OK
